@@ -1,0 +1,25 @@
+Welcome to the Codekamon wiki!
+
+[Project Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=6767418)
+
+# Members:
+|CCID|Github Username|
+|-------------|---------------|
+|cruzmart|cruzmart|
+|ruijun2|Drahcir16384|
+|rom|RyanLeftLegpopper|
+|ssehrawa|ssehrawat01|
+|rahulpre|Rahulpreet7|
+|yzeng8|yzeng8|
+
+# Meetings:
+* Meeting 1
+* Meeting 2
+
+# Project Milestones:
+* Part 1
+  * [team.txt](https://github.com/CMPUT301W23T02/Codekamon/blob/main/team.txt)
+* Part 2
+  * Product Backlog
+  * CRC Cards
+  * Story Board
