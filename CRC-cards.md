@@ -17,7 +17,15 @@ User
 |Resbonsibilities|Collaborators|
 | ------------- | ------------- |
 | Takes photos of QR codes  | QRcode |
-|   | photos |
+| Has/Update statistics of owned QR codes  | photos |
+| Has account information  | statistics|
+
+Statistics
+|Resbonsibilities|Collaborators|
+| ------------- | ------------- |
+| Owned by user | User|
+| Shown/own information of collected QR code | QRcode |
+|   | photo|
 
 
 
