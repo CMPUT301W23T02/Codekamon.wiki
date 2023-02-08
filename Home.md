@@ -14,7 +14,7 @@ Welcome to the Codekamon wiki!
 
 # Meetings:
 * Meeting 1
-* Meeting 2
+* [Meeting 2](https://github.com/CMPUT301W23T02/Codekamon/wiki/Meeting-2)
 
 # Project Milestones:
 * Part 1
