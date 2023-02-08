@@ -13,7 +13,7 @@ Welcome to the Codekamon wiki!
 |yzeng8|yzeng8|
 
 # Meetings:
-* Meeting 1
+* [Meeting 1](https://github.com/CMPUT301W23T02/Codekamon/wiki/Meeting-1)
 * [Meeting 2](https://github.com/CMPUT301W23T02/Codekamon/wiki/Meeting-2)
 
 # Project Milestones:
