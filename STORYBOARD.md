@@ -1,2 +1,2 @@
 # INITIAL STORYBOARD
-![Untitled](https://user-images.githubusercontent.com/70101790/217644124-c0f894bb-a0ac-4aa7-8a0e-2b8f4e96074d.png)
+![Untitled](https://user-images.githubusercontent.com/70101790/217644411-88a4f753-21d5-436a-b1ef-fff30160a487.svg)
