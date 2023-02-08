@@ -27,5 +27,14 @@ Statistics
 | Shown/own information of collected QR code | QRcode |
 |   | photo|
 
+System
+|Resbonsibilities|Collaborators|
+| ------------- | ------------- |
+| Gives user an option to upload the QRcode object and its geolocation (This is maditory). If it is a ID card decline automatically, however still assign points. | Users|
+| - Has all the found QRcodes, with a hash value | Geolocation |
+| - Has the Geolocation of the QRcode that has been found with the distance from the user to that code. | QRcodes |
+|- Show the Score of these QRcodes when found and scanned|Score|
+|- Gives out scores to User that finds a specific QRcode||
+
 
 
