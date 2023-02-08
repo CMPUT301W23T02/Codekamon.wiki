@@ -21,5 +21,5 @@ Welcome to the Codekamon wiki!
   * [team.txt](https://github.com/CMPUT301W23T02/Codekamon/blob/main/team.txt)
 * Part 2
   * Product Backlog
-  * CRC Cards
+  * [CRC cards](https://github.com/CMPUT301W23T02/Codekamon/wiki/CRC-cards)
   * Story Board
