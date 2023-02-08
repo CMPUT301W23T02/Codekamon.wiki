@@ -6,3 +6,18 @@ QRcode
 |Has a geographical position|geoLocation|
 |Has a unque hash value||
 |Has a score||
+
+Camera
+|Resbonsibilities|Collaborators|
+| ------------- | ------------- |
+| Used to take photos of QR codes by User  | QRcode |
+| User can add photos  | User |
+
+User
+|Resbonsibilities|Collaborators|
+| ------------- | ------------- |
+| Takes photos of QR codes  | QRcode |
+|   | photos |
+
+
+
