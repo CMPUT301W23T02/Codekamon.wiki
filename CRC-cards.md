@@ -16,7 +16,7 @@ Camera
 User
 |Resbonsibilities|Collaborators|
 | ------------- | ------------- |
-| Takes photos of QR codes  | QRcode |
+| Takes photos of QR codes  | QRcode / Camera |
 | Has/Update statistics of owned QR codes  | photos |
 | Has account information  | statistics|
 
