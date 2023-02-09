@@ -36,7 +36,7 @@ System
 |- Show the Score of these QR codes when found and scanned|Score|
 |- Gives out scores to User that finds a specific QRcode||
 
-[Wallet/Records](https://github.com/CMPUT301W23T02/Codekamon/wiki/CRC-cards/)
+Wallet/Records
 |Resbonsibilities|Collaborators|
 | ------------- | ------------- |
 | - Tracks all of the QR codes by user| User / QRcode / Geolocation |
