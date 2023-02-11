@@ -10,7 +10,7 @@
 
 ![](https://github.com/CMPUT301W23T02/Codekamon/blob/story-board-edit/state%20pngs/sign%20up.png)
 
-## Stage 2 (Player Profile Stage):
+## Stage 2 (Code Profile Stage):
 
 ![](https://github.com/CMPUT301W23T02/Codekamon/blob/story-board-edit/state%20pngs/your%20codes.png)
 
