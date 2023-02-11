@@ -18,7 +18,7 @@ User
 | ------------- | ------------- |
 | Takes photos of QR codes  | QRcode / Camera |
 | Has/Update statistics of owned QR codes  | photos |
-| Has account information  | statistics|
+| Has account information  | Statistics|
 
 Statistics
 |Resbonsibilities|Collaborators|
