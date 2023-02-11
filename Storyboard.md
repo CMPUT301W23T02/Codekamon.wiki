@@ -1,4 +1,12 @@
-# Initial Story Board:
+# Final Story Board:
+
+***
+* The storyboard was designed to be implemented into several stages(sequences), each stages diagram was designed and shown below.
+ 
+
+***
+
+
 ## Stage 1 ( User Sign-up Stage ):
 
 
@@ -20,6 +28,6 @@
 
 ![](https://github.com/CMPUT301W23T02/Codekamon/blob/story-board-edit/state%20pngs/map.png)
 
-## Stage 5 (Find Player Stage):
+## Stage 6 (Find Player Stage):
 
 ![](https://github.com/CMPUT301W23T02/Codekamon/blob/story-board-edit/state%20pngs/map.png)
