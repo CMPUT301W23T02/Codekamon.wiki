@@ -1,4 +1,4 @@
-QRcode
+## QRcode
 |Resbonsibilities|Collaborators|
 | ------------- | ------------- |
 | Can be scanned by User Camara for points  | Camara  |
@@ -7,27 +7,27 @@ QRcode
 |Has a unique hash value||
 |Has a score||
 
-Camera
+## Camera
 |Resbonsibilities|Collaborators|
 | ------------- | ------------- |
 | Used to take photos of QR codes by User  | QRcode |
 | User can add photos  | User |
 
-User
+## User
 |Resbonsibilities|Collaborators|
 | ------------- | ------------- |
 | Takes photos of QR codes  | QRcode / Camera |
 | Has/Update statistics of owned QR codes  | photos |
 | Has account information  | Statistics|
 
-Statistics
+## Statistics
 |Resbonsibilities|Collaborators|
 | ------------- | ------------- |
 | Owned by user | User|
 | Shown/own information of collected QR code | QRcode |
 |   | photo|
 
-System
+## System
 |Resbonsibilities|Collaborators|
 | ------------- | ------------- |
 | Gives the user an option to upload the QRcode object and its geolocation (This is mandatory). If it is an ID card declined automatically, however, still assigns points. | User|
@@ -36,7 +36,7 @@ System
 |- Show the Score of these QR codes when found and scanned|Score|
 |- Gives out scores to User that finds a specific QRcode||
 
-Wallet/Records
+## Wallet/Records
 |Resbonsibilities|Collaborators|
 | ------------- | ------------- |
 | - Tracks all of the QR codes by user| User / QRcode / Geolocation |
