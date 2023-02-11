@@ -1,25 +1,25 @@
+
+***
+* This is the CRC cards Wiki page, where we list a number of classes that will be encountered during the implementation of the app.
+* Each class has its own responsibilities
+* Each class can be associated with other classes by collaboration 
+
+***
+
 ## QRcode
 |Resbonsibilities|Collaborators|
 | ------------- | ------------- |
 | Can be scanned by User Camara for points  | Camara  |
 | Has a visual representation (i.e a pokemon look)  | Photo |
-|Has a geographical position|Location|
-|Has a unique hash value||
-|Has a score||
+| Has a geographical position|geoLocation|
+| Has a unique hash value||
+| Has a corresponding score generated ||
 
 ## Camera
 |Resbonsibilities|Collaborators|
 | ------------- | ------------- |
-| Used to take photos of QR codes by User  | QRcode |
-| User can add photos  | User |
-
-## Map
-|Resbonsibilities|Collaborators|
-| ------------- | ------------- |
-| show nearby QR code | QRcode  |
-| show scores of nearby QR code  | |
-| show location of nearby QR code  | |
-
+| Can be used to record QR codes by User  | QRcode |
+| User can add photos | User |
 
 ## User
 |Resbonsibilities|Collaborators|
