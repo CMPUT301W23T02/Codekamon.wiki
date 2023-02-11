@@ -27,6 +27,7 @@
 | Takes photos of QR codes  | QRcode / Camera |
 | Has/Update statistics of owned QR codes  | photos |
 | Has account information  | Statistics|
+| Can add or remove QR code from its account| |
 | Has user profile Information| |
 
 ## Statistics
