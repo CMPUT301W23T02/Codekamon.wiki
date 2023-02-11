@@ -33,7 +33,7 @@
 |Resbonsibilities|Collaborators|
 | ------------- | ------------- |
 | Owned by user | User|
-| Shown/Owned information of collected QR code(Geolocation or score ect)| QRcode / Photo / Geolocation |
+| Shown/Owned information of collected QR code(Geolocation or Score etc)| QRcode / Photo / Geolocation |
 
 ## Geolocation
 |Resbonsibilities|Collaborators|
