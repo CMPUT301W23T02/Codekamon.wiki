@@ -3,7 +3,7 @@
 | ------------- | ------------- |
 | Can be scanned by User Camara for points  | Camara  |
 | Has a visual representation (i.e a pokemon look)  | Photo |
-|Has a geographical position|geoLocation|
+|Has a geographical position|Location|
 |Has a unique hash value||
 |Has a score||
 
@@ -12,6 +12,14 @@
 | ------------- | ------------- |
 | Used to take photos of QR codes by User  | QRcode |
 | User can add photos  | User |
+
+## Map
+|Resbonsibilities|Collaborators|
+| ------------- | ------------- |
+| show nearby QR code | QRcode  |
+| show scores of nearby QR code  | |
+| show location of nearby QR code  | |
+
 
 ## User
 |Resbonsibilities|Collaborators|
