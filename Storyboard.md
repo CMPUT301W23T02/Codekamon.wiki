@@ -26,6 +26,6 @@
 
 ![](https://github.com/CMPUT301W23T02/Codekamon/blob/story-board-edit/state%20pngs/leaderboard.png)
 
-## Stage 6 (Find Player Stage):
+## Stage 6 (Find Other Player Profile Stage):
 
 ![](https://github.com/CMPUT301W23T02/Codekamon/blob/story-board-edit/state%20pngs/find%20player.png)
