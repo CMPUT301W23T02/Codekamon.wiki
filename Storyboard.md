@@ -26,8 +26,8 @@
 
 ## Stage 5 (Scoring Board Stage):
 
-![](https://github.com/CMPUT301W23T02/Codekamon/blob/story-board-edit/state%20pngs/map.png)
+![](https://github.com/CMPUT301W23T02/Codekamon/blob/story-board-edit/state%20pngs/leaderboard.png)
 
 ## Stage 6 (Find Player Stage):
 
-![](https://github.com/CMPUT301W23T02/Codekamon/blob/story-board-edit/state%20pngs/map.png)
+![](https://github.com/CMPUT301W23T02/Codekamon/blob/story-board-edit/state%20pngs/find%20player.png)
