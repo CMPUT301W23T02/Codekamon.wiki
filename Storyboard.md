@@ -1,8 +1,11 @@
 ***
 * The storyboard was designed to be implemented into several stages(sequences), each stage diagram was designed and shown below.
 * User Sign-up Stage: This stage is used for the users to sign up their accounts and set up account information.
-* Code Profile Stage: This stage is used for add and/or remove code and/or update statistic information. 
- 
+* Code Profile Stage: This stage is used to add and/or remove code and/or update statistic information. 
+* Scanning QR Code Stage: This stage is used for the user to scan their QR code through the camera and update the account statistic.
+* Corresponding Map Stage: This stage is used to track the geolocation corresponding to each QR code.
+* Scoring board Stage: This stage can be used to track the scoring information and ranking of all users.
+* Find Other User Stage: This stage can be used to search, track and access other users' Information or account statistics.
 
 ***
 
