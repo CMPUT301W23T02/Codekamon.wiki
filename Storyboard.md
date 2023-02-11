@@ -1,7 +1,7 @@
 # Final Story Board:
 
 ***
-* The storyboard was designed to be implemented into several stages(sequences), each stages diagram was designed and shown below.
+* The storyboard was designed to be implemented into several stages(sequences), each stage diagram was designed and shown below.
  
 
 ***
