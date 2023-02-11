@@ -51,11 +51,12 @@
 | Tracks all of the QR codes by user | User / QRcode / Geolocation |
 
 
-## Wallet/Records
+## LeadingBoard Records
 |Resbonsibilities|Collaborators|
 | ------------- | ------------- |
 | Tracks all of the QR codes by user| User / QRcode / Geolocation |
 | Tracks the total score value of all QR codes by user | QRcode / User|
+| Can track or find other User and its profile through QR code | User |
 
 
 
