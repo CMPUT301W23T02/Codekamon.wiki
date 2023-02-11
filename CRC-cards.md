@@ -35,16 +35,6 @@
 | Owned by user | User|
 | Shown/own information of collected QR code | QRcode / Photo|
 
-## System
-|Resbonsibilities|Collaborators|
-| ------------- | ------------- |
-| Gives the user an option to upload the QRcode object and its geolocation (This is mandatory). If it is an ID card declined automatically, however, still assigns points. | User|
-| Has all the found QR codes, with a hash value | Geolocation |
-| Has the Geolocation of the QRcode been found with the distance from the user to that code. | QR codes |
-| Show the Score of these QR codes when found and scanned|Score|
-| Gives out scores to User that finds a specific QRcode||
-
-
 ## Geolocation
 |Resbonsibilities|Collaborators|
 | ------------- | ------------- |
