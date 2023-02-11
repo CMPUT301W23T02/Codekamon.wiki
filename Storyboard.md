@@ -1,18 +1,18 @@
 # Initial Story Board:
-## Stage 1 ( Sign-up Stage ):
+## Stage 1 ( User Sign-up Stage ):
 
 
 ![](https://github.com/CMPUT301W23T02/Codekamon/blob/story-board-edit/state%20pngs/sign%20up.png)
 
-## Stage 2 (Scanning Stage):
+## Stage 2 (Scanning QR Code Stage):
 
 ![](https://github.com/CMPUT301W23T02/Codekamon/blob/story-board-edit/state%20pngs/scanning%20code.png)
 
-## Stage 3 (Mapping Stage):
+## Stage 3 (Correspond Mapping Stage):
 
 ![](https://github.com/CMPUT301W23T02/Codekamon/blob/story-board-edit/state%20pngs/map.png)
 
-## Stage 4 (Leader Board Stage):
+## Stage 4 (Scoring Board Stage):
 
 ![](https://github.com/CMPUT301W23T02/Codekamon/blob/story-board-edit/state%20pngs/map.png)
 
