@@ -38,7 +38,7 @@
 ## Geolocation
 |Resbonsibilities|Collaborators|
 | ------------- | ------------- |
-| Tracks all of the QR codes by user | User / QRcode / Geolocation |
+| Can be used to store geolocation information corresponding to each QR code | User / QRcode |
 
 
 ## LeadingBoard Records
