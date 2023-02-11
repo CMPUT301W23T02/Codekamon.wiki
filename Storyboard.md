@@ -4,15 +4,19 @@
 
 ![](https://github.com/CMPUT301W23T02/Codekamon/blob/story-board-edit/state%20pngs/sign%20up.png)
 
-## Stage 2 (Scanning QR Code Stage):
+## Stage 2 (Player Profile Stage):
+
+![](https://github.com/CMPUT301W23T02/Codekamon/blob/story-board-edit/state%20pngs/your%20codes.png)
+
+## Stage 3 (Scanning QR Code Stage):
 
 ![](https://github.com/CMPUT301W23T02/Codekamon/blob/story-board-edit/state%20pngs/scanning%20code.png)
 
-## Stage 3 (Correspond Mapping Stage):
+## Stage 4 (Correspond Mapping Stage):
 
 ![](https://github.com/CMPUT301W23T02/Codekamon/blob/story-board-edit/state%20pngs/map.png)
 
-## Stage 4 (Scoring Board Stage):
+## Stage 5 (Scoring Board Stage):
 
 ![](https://github.com/CMPUT301W23T02/Codekamon/blob/story-board-edit/state%20pngs/map.png)
 
