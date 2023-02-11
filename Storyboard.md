@@ -1,5 +1,7 @@
 ***
 * The storyboard was designed to be implemented into several stages(sequences), each stage diagram was designed and shown below.
+* User Sign-up Stage: This stage is used for the users to sign up their accounts and set up account information.
+* Code Profile Stage: This stage is used for add and/or remove code and/or update statistic information. 
  
 
 ***
