@@ -41,6 +41,13 @@
 | ------------- | ------------- |
 | Can be used to store geolocation information corresponding to each QR code | User / QRcode |
 
+## Map
+|Resbonsibilities|Collaborators|
+| ------------- | ------------- |
+| Show nearby QR codes | QRcode |
+| Show points of nearby QR codes|Geolocation|
+| Show Geolocation of nearby QR codes||
+
 
 ## LeadingBoard Records
 |Resbonsibilities|Collaborators|
