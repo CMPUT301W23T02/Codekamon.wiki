@@ -1,3 +1,5 @@
 ### Discussion
 * Ask the Ta : Why do we need meeting minutes if we have sprint planning meetings and reviews ?
 * What user stories did yzeng8 and ruijun2 do ?
+* Sprint Retrospective
+* Sprint Review
