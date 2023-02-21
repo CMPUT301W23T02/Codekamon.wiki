@@ -15,6 +15,7 @@ Welcome to the Codekamon wiki!
 # Meetings:
 * [Meeting 1](https://github.com/CMPUT301W23T02/Codekamon/wiki/Meeting-1-%5B-2023-01-31%5D)
 * [Meeting 2](https://github.com/CMPUT301W23T02/Codekamon/wiki/Meeting-2-%5B2023-02-08%5D)
+* [Meeting 3](https://github.com/CMPUT301W23T02/Codekamon/wiki/Meeting-3-%5B2023-02-19%5D)
 
 # Project Milestones:
 * Part 1
