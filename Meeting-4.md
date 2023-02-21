@@ -5,3 +5,4 @@
 * Sprint Review
 * All team members present must review the completed user stories
 * All members must send me their SHA1
+* Does adding codes in the database and refreshing map work ?
