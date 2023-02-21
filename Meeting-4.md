@@ -3,3 +3,4 @@
 * What user stories did yzeng8 and ruijun2 do ?
 * Sprint Retrospective
 * Sprint Review
+* All team members present must review the completed user stories
