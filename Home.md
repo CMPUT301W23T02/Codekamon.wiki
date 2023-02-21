@@ -22,4 +22,4 @@ Welcome to the Codekamon wiki!
 * Part 2
   * [Product Backlog](https://github.com/CMPUT301W23T02/Codekamon/wiki/Product-Backlog)
   * [CRC cards](https://github.com/CMPUT301W23T02/Codekamon/wiki/CRC-cards)
-  * [Storyboard](https://github.com/CMPUT301W23T02/Codekamon/wiki/Storyboard)
+  * [Storyboard](https://github.com/CMPUT301W23T02/Codekamon/wiki/Part-2-Storyboard)
