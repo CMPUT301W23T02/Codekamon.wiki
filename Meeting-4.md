@@ -7,3 +7,4 @@
 * All members must send me their SHA1
 * Does adding codes in the database and refreshing map work ?
 * Cruz did US 05.02.01
+* Merge to main the branch add_scan_qrcode
