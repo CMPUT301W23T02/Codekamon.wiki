@@ -9,3 +9,4 @@
 * Cruz did US 05.02.01
 * Merge to main the branch add_scan_qrcode
 * Resource error ask Ta
+* Propose change to the project requirement page
