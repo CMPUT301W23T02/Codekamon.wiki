@@ -11,4 +11,5 @@
 * Sprint Retrospective
 * I think individual assignments are better though should not mean disable pair programming but help programming instead.
 * Ask about test cases deliverable (android test and method test)
-
+* are activity classes controllers ?
+* have every requirements finished a week before the deadline so we can ask the ta to look it over the meeting before the deadline and make tweaks
