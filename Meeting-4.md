@@ -9,3 +9,4 @@
 * Resource error ask Ta
 * Propose change to the project requirement page
 * Sprint Retrospective
+* I think individual assignments are better though should not mean disable pair programming but help programming instead.
