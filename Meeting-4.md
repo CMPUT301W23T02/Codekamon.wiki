@@ -10,4 +10,3 @@
 * Propose change to the project requirement page
 * Sprint Retrospective
 * I think individual assignments are better though should not mean disable pair programming but help programming instead.
-*Ask ta if there is a minimum number of user stories that need to be done at part 3
