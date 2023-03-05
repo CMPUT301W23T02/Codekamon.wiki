@@ -17,6 +17,9 @@
 <html>
  <body>
   <!--StartFragment-->
+Use content field in QR code to make the visualization <br>
+In sprint 2 (march 5 to march 13), we are just doing the rest of the project part 3 deliverables.
+The task is partitioned <br>
 
   <!--EndFragment-->
  </body>
@@ -28,6 +31,10 @@
   <!--StartFragment-->
 Maps activity don't work <br>
 Ask ta about sign up and main being not bright in the next lab <br>
+QR code not getting stored in the database <br>
+QR code visualization <br>
+Ask about ui tests in the lab <br>
+
   <!--EndFragment-->
  </body>
 </html>
