@@ -27,7 +27,7 @@
  <body>
   <!--StartFragment-->
 Maps activity don't work <br>
-Ask ta about sign up and main being not bright
+Ask ta about sign up and main being not bright in the next lab <br>
   <!--EndFragment-->
  </body>
 </html>
