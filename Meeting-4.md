@@ -27,6 +27,7 @@
  <body>
   <!--StartFragment-->
 Maps activity don't work
+Ask ta about sign up and main being not bright
   <!--EndFragment-->
  </body>
 </html>
