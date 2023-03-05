@@ -25,7 +25,7 @@
 <html>
  <body>
   <!--StartFragment-->
-
+Maps activity don't work
   <!--EndFragment-->
  </body>
 </html>
