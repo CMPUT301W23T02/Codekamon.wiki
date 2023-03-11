@@ -23,6 +23,6 @@ Welcome to the Codekamon wiki!
 * Part 1
   * [Team](https://github.com/CMPUT301W23T02/Codekamon/blob/main/team.txt)
 * Part 2
-  * [Product Backlog](https://github.com/CMPUT301W23T02/Codekamon/wiki/Product-Backlog)
+  * [Product Backlog](https://github.com/CMPUT301W23T02/Codekamon/wiki/Part-2-Product-Backlog)
   * [CRC cards](https://github.com/CMPUT301W23T02/Codekamon/wiki/CRC-cards)
   * [Storyboard](https://github.com/CMPUT301W23T02/Codekamon/wiki/Part-2-Storyboard)
