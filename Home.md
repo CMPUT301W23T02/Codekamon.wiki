@@ -33,3 +33,4 @@ Welcome to the Codekamon wiki!
   * [Sprint Planning](https://github.com/CMPUT301W23T02/Codekamon/wiki/Part-3:-Scrum-Sprint-Planning-Meetings-and-Reviews)
   * [UML](https://github.com/CMPUT301W23T02/Codekamon/wiki/Part-3:-UML)
   * [JavaDocumentation](https://github.com/CMPUT301W23T02/Codekamon/tree/main/Documentation)
+  * [Addressing TA feedback for Part 2](https://github.com/CMPUT301W23T02/Codekamon/wiki/Addressing-Feedback-of-Project-part-2)
