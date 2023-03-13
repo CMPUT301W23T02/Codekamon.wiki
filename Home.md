@@ -29,7 +29,7 @@ Welcome to the Codekamon wiki!
   * [Storyboard](https://github.com/CMPUT301W23T02/Codekamon/wiki/Part-2-Storyboard)
 * Part 3
   * [Product Backlog](https://github.com/CMPUT301W23T02/Codekamon/wiki/Part-3-:-Product-Backlog)
-  * [Address TA feedback](https://github.com/CMPUT301W23T02/Codekamon/wiki/Part-3:-Address-TA-feedback)
+  * [Updated CRC Cards](https://github.com/CMPUT301W23T02/Codekamon/wiki/Part-3:-Updated-CRC-Cards)
   * [Storyboard](https://github.com/CMPUT301W23T02/Codekamon/wiki/Part-3-:-Storyboard)
   * [Sprint Planning](https://github.com/CMPUT301W23T02/Codekamon/wiki/Part-3:-Scrum-Sprint-Planning-Meetings-and-Reviews)
   * [UML](https://github.com/CMPUT301W23T02/Codekamon/wiki/Part-3:-UML)
