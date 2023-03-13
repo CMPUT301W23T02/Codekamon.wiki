@@ -12,8 +12,7 @@
 
 ## Stage 1 ( User Sign-up Stage ):
 
-
-![](https://raw.githubusercontent.com/CMPUT301W23T02/Codekamon/main/state%20pngs/signUpAndMainStoryBoard3.jpg)
+![](https://github.com/CMPUT301W23T02/Codekamon/blob/main/state%20pngs/sign%20up.png)
 
 ## Stage 2 (Code Profile Stage):
 
