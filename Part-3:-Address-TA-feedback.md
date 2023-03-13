@@ -1,4 +1,4 @@
-
+# Feedback : CRC cards need to contain database connectivity, view, and activity classes  
 ***
 * This is the CRC cards Wiki page, where we list a number of classes that will be encountered during the implementation of the app.
 * Each class has its own responsibilities
