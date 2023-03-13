@@ -61,9 +61,9 @@
 ## Maps Activity
 |Resbonsibilities|Collaborators|
 | ------------- | ------------- |
-| Show nearby QR codes | QR |
-| Show points of nearby QR codes|Geolocation|
-| Show Geolocation of nearby QR codes||
+| Show nearby QR codes | QRcode |
+| Show points/makers that represent QR Code |Geolocation, QRcode|
+| Show Geolocation of nearby marker/position of QR Code from Player's position| Geolocation, Player, QR code||
 
 
 ## LeaderBoardActivity
