@@ -30,6 +30,13 @@
 | Can add or remove QR codes from the account| |
 | Has user profile Information| |
 
+## Signup Activity
+|Resbonsibilities|Collaborators|
+| ------------- | ------------- |
+| Allows new user to sign up | User  |
+| Sends information regarding new user to the database | PlayerDb|
+| Allows existing user to sign in automatically |  |
+
 ## Statistics
 |Resbonsibilities|Collaborators|
 | ------------- | ------------- |
@@ -57,9 +64,3 @@
 | Can track or find other Users and its profile through QR code | User |
 
 
-## Signup Activity
-|Resbonsibilities|Collaborators|
-| ------------- | ------------- |
-| Allows new player to sign up | User / QRcode / Geolocation |
-| Sends information regarding new user to the database | QRcode / User|
-| Allows existing player to sign in automatically | User |
