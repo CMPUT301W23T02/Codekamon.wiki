@@ -1,5 +1,4 @@
 # Project Part 3 : UML
-Click On This Link To View UML: [this link](https://drive.google.com/file/d/18n5fvoNmvHzCxqBOoQCCPXBCeeMzqHa-/view)
 
 Given below is an image of the UML Diagram for Project Part 3 which you can also access using [this link](https://drive.google.com/file/d/18n5fvoNmvHzCxqBOoQCCPXBCeeMzqHa-/view).
 
