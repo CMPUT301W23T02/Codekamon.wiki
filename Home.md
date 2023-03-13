@@ -32,3 +32,4 @@ Welcome to the Codekamon wiki!
   * [Storyboard](https://github.com/CMPUT301W23T02/Codekamon/wiki/Part-3-:-Storyboard)
   * [Sprint Planning](https://github.com/CMPUT301W23T02/Codekamon/wiki/Part-3:-Scrum-Sprint-Planning-Meetings-and-Reviews)
   * [UML](https://github.com/CMPUT301W23T02/Codekamon/wiki/Part-3:-UML)
+  * [JavaDocumentation](https://github.com/CMPUT301W23T02/Codekamon/tree/main/Documentation)
