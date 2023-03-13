@@ -9,39 +9,49 @@
 ## QRcode
 |Resbonsibilities|Collaborators|
 | ------------- | ------------- |
-| Can be scanned through User by Camara for earning points  | Camara  |
-| Has a visual representation (i.e a pokemon look)  | Photo |
+| Can be scanned through player by Camara for earning points  | Camara  |
+| Has a visual representation (i.e a pokemon look)  |  |
 | Has a geographical position|Geolocation|
 | Has a unique hash value||
 | Has a corresponding score generated ||
 
-## Camera
+## QRcode ScanningActivity
 |Resbonsibilities|Collaborators|
 | ------------- | ------------- |
-| Can be used to record QR codes by User  | QRcode |
-| User can add photos | User |
+| Player can Scan QRCodes  | Camara  |
+| Player has the option to taking or not taking a photo the the scanned code  | PlayerDB, QRCodeDB |
+| Player has the option of recording geographical position|Geolocation|
+| Adds the scanned code to the database ||
 
-## User
+
+## Player
 |Resbonsibilities|Collaborators|
 | ------------- | ------------- |
-| Takes photos of QR codes  | QRcode / Camera |
-| Has/Update statistics of owned QR codes  | photos |
-| Has account information  | Statistics|
+| Takes photos of QR codes  | QRcode |
+| Has/Update statistics of owned QR codes  | QRCodeScanning Activity |
+| Has account information  | PlayerDB|
 | Can add or remove QR codes from the account| |
-| Has user profile Information| |
+| Has player profile Information| |
 
 ## Signup Activity
 |Resbonsibilities|Collaborators|
 | ------------- | ------------- |
-| Allows new user to sign up | User  |
-| Sends information regarding new user to the database | PlayerDb|
+| Allows new player to sign up | User  |
+| Sends information regarding new player to the database | PlayerDb|
 | Allows existing user to sign in automatically |  |
 
-## Statistics
+## PlayerDB
+|Resbonsibilities|Collaborators|
+| ------------- | ------------- |
+| Stores information regarding the player's info( name, email, no. of scanned codes, highest score etc.)| User, Leaderboard  |
+| Information can be accessed by other classes| OtherUsersActivity |
+
+## QRCodeDB
 |Resbonsibilities|Collaborators|
 | ------------- | ------------- |
 | Owned by user | User|
-| Shown/Owned information of collected QR code(Geolocation or Score etc)| QRcode / Photo / Geolocation |
+| Stores information regarding the player's info( name, email, no. of scanned codes, highest score etc.)| Leaderboard  |
+| Information can be accessed by other classes| OtherUsersActivity |
 
 ## Geolocation
 |Resbonsibilities|Collaborators|
@@ -56,11 +66,24 @@
 | Show Geolocation of nearby QR codes||
 
 
-## LeadingBoard Records
+## LeaderBoardActivity
 |Resbonsibilities|Collaborators|
 | ------------- | ------------- |
-| Tracks all of the QR codes by user with corresponding score | User / QRcode / Geolocation |
-| Tracks the total score value of all QR codes by user | QRcode / User|
-| Can track or find other Users and its profile through QR code | User |
+| Displays Global Ranking of players sorted by either Total Score or Higest Scoring unique QRCode | Player  |
+| Can see other users profile by clicking on their name | PlayerDB , OtherUserACtivity |
+
+## OtherUserActivity
+|Resbonsibilities|Collaborators|
+| ------------- | ------------- |
+| Displays the users profile information (name, email, total score etc.) | PlayerDB  |
+| Can see the QRcodes scanned by the user by clicking on the QRCode icon | UserCodesActivity |
+
+## UserCodesActivity
+|Resbonsibilities|Collaborators|
+| ------------- | ------------- |
+| Displays the QRCodes(name, score) scanned by the selected player | QRCodeDB  |
+
+
+
 
 
