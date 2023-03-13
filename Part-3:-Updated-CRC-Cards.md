@@ -55,3 +55,11 @@
 | Tracks all of the QR codes by user with corresponding score | User / QRcode / Geolocation |
 | Tracks the total score value of all QR codes by user | QRcode / User|
 | Can track or find other Users and its profile through QR code | User |
+
+
+## Signup Activity
+|Resbonsibilities|Collaborators|
+| ------------- | ------------- |
+| Allows new player to sign up | User / QRcode / Geolocation |
+| Sends information regarding new user to the database | QRcode / User|
+| Allows existing player to sign in automatically | User |
