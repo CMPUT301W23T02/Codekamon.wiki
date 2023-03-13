@@ -5,5 +5,4 @@
 * Risks are assigned using values - Low, Medium and High and essentially represent "a subjective rating of the relative uncertainty around the successful completion of a user story".
 
 # Initial Product Backlog:
-
-
+<img width="391" alt="Screenshot 2023-02-10 at 2 59 43 PM" src="https://user-images.githubusercontent.com/70101790/218209661-d676e316-0123-43fd-a234-e5d36b72fe4e.png">
