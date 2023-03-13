@@ -58,10 +58,10 @@
 | ------------- | ------------- |
 | Can be used to store geolocation information corresponding to each QR code | User / QRcode |
 
-## Map
+## Maps Activity
 |Resbonsibilities|Collaborators|
 | ------------- | ------------- |
-| Show nearby QR codes | QRcode |
+| Show nearby QR codes | QR |
 | Show points of nearby QR codes|Geolocation|
 | Show Geolocation of nearby QR codes||
 
