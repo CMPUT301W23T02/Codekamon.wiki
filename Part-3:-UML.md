@@ -1,3 +1,2 @@
 # Project Part 3 : UML
-## 1. ScanActivity UML diagram
-![](https://github.com/CMPUT301W23T02/Codekamon/blob/qrcode-scan-test-UMLadd/UML%20pngs/QRCode-related-UML.png)
+[UML (Complete Diagram)](https://drive.google.com/file/d/18n5fvoNmvHzCxqBOoQCCPXBCeeMzqHa-/view)
