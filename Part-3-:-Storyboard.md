@@ -25,7 +25,7 @@
 
 ## Stage 4 (Correspond Mapping Stage):
 
-![](https://github.com/CMPUT301W23T02/Codekamon/blob/main/state%20pngs/map.png)
+![](https://github.com/CMPUT301W23T02/Codekamon/tree/main/state%20pngs/mapPart3.png)
 
 ## Stage 5 (Leaderboard Stage):
 
