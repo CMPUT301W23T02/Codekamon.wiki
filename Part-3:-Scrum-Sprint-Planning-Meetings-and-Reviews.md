@@ -30,7 +30,7 @@
 ### What went well ?
 * 
 ### What could be improved ?
-* Practice of Ping Pong Programming
+* Practice of TDD
 ## Sprint Review
 ### Work completed
 * 
