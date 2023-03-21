@@ -1,4 +1,4 @@
-# Sprint 3 : March 16 - Current ( DRAFT )
+# Sprint 3 : March 16 - March 21
 ## Planning Meeting
 ### User Stories Planned
 * cruzmart and rom : 
