@@ -1,9 +1,9 @@
 # Sprint 3 : March 16 - March 21
 ## Planning Meeting
 ### User Stories Planned
-* cruzmart and rom : 
-* ssehrawa and rahulpre : 
-* ruijun2 and yzeng8 : 
+* cruzmart and rom : [US 02.02.01](https://github.com/CMPUT301W23T02/Codekamon/issues/10)
+* ssehrawa and rahulpre : [US 01.02.01](https://github.com/CMPUT301W23T02/Codekamon/issues/3), [US 01.04.01](https://github.com/CMPUT301W23T02/Codekamon/issues/5), [US 05.01.01](https://github.com/CMPUT301W23T02/Codekamon/issues/17), [US 01.03.01](https://github.com/CMPUT301W23T02/Codekamon/issues/4), [US 02.03.01](https://github.com/CMPUT301W23T02/Codekamon/issues/11)
+* ruijun2 and yzeng8 : [US 02.06.01](https://github.com/CMPUT301W23T02/Codekamon/issues/14), [US 02.05.01](https://github.com/CMPUT301W23T02/Codekamon/issues/13), [US 02.01.01](https://github.com/CMPUT301W23T02/Codekamon/issues/9), [US 02.04.01](https://github.com/CMPUT301W23T02/Codekamon/issues/12)
 ## Sprint Retrospective
 ### What went well ?
 * 
