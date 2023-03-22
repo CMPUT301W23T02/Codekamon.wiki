@@ -8,12 +8,13 @@
 ### What went well ?
 * 
 ### What could be improved ?
-* 
+* More testing so that we can feel safe adding more features moving forward.
 ## Sprint Review
 ### Work completed
-* 
+* [US 02.02.01](https://github.com/CMPUT301W23T02/Codekamon/issues/10)
+* [US 05.01.01](https://github.com/CMPUT301W23T02/Codekamon/issues/17)
 ### Work not completed
-* 
+* The rest of user stories planned.
 ### Current system state
 * Player can sign up with a unique username and contact details on some devices
 * Player can reopen the app and not have to log in on some devices
@@ -22,3 +23,7 @@
 * Player can reject taking photo of location and geolocation
 * Player can see the leader board
 * Player can see other people's profile
+* Player can search for other players
+* Player can comment on qr codes
+* Player can search for QRCodes in the map
+* Player can scan qr code and see it on the map
