@@ -59,7 +59,7 @@
 * Player can scan qr code and see it on the map
 * QR codes have human readable name and naming automated naming system
 * Can now scan barcodes
-# Sprint 4 : March 28 - April 3
+# Sprint 5 : March 28 - April 3
 ## Planning Meeting
 ### User Stories Planned
 * cruzmart and rom : 
