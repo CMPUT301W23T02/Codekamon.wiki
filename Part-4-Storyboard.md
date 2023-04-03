@@ -35,3 +35,6 @@
 ## Stage 6 (Find Other Player Profile Stage):
 
 ![](https://github.com/CMPUT301W23T02/Codekamon/blob/main/state%20pngs/find%20player.png)
+
+## QR code details and commenting
+![](https://raw.githubusercontent.com/CMPUT301W23T02/Codekamon/main/state%20pngs/commenting.png)
