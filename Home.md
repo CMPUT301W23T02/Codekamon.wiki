@@ -37,7 +37,7 @@ Welcome to the Codekamon wiki!
   * [Addressing TA feedback for Part 2](https://github.com/CMPUT301W23T02/Codekamon/wiki/Addressing-TA-Feedback-of-Project-Part-2)
 * Part 4
   * [Product Backlog](https://github.com/CMPUT301W23T02/Codekamon/wiki/Part-4-Product-Backlog)
-  * [Storyboard]()
+  * [Storyboard](https://github.com/CMPUT301W23T02/Codekamon/wiki/Part-4-Storyboard)
   * [Sprint Planning](https://github.com/CMPUT301W23T02/Codekamon/wiki/Part-4-Sprint-Planning-and-Reviews)
   * [UML](https://github.com/CMPUT301W23T02/Codekamon/wiki/Part-4-UML)
   * [JavaDocumentation]()
