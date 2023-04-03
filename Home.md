@@ -41,3 +41,4 @@ Welcome to the Codekamon wiki!
   * [Sprint Planning](https://github.com/CMPUT301W23T02/Codekamon/wiki/Part-4-Sprint-Planning-and-Reviews)
   * [UML](https://github.com/CMPUT301W23T02/Codekamon/wiki/Part-4-UML)
   * [JavaDocumentation](https://github.com/CMPUT301W23T02/Codekamon/tree/main/javadocs)
+  * [Addressing TA feedback for Part 3](https://github.com/CMPUT301W23T02/Codekamon/wiki/Addressing-TA-Feedback-of-Project-Part-3)
