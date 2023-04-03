@@ -1,4 +1,3 @@
----needs to be edited---
 # Part 4 : User Interface Mockups and Storyboards
 ***
 * The storyboard was designed to be implemented into several stages(sequences), each stage diagram was designed and shown below.
@@ -18,7 +17,7 @@
 
 ## Stage 2 (Code Profile Stage):
 
-![](https://github.com/CMPUT301W23T02/Codekamon/blob/main/state%20pngs/your%20codes.png)
+![Your Codes](https://user-images.githubusercontent.com/70101790/229608719-09959fae-b3d5-4754-99ca-39d540eaa20d.png)
 
 ## Stage 3 (Scanning QR Code Stage):
 
