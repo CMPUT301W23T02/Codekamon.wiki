@@ -1,4 +1,4 @@
-* Given below is a frozen depiction of our Project Part 4 (Final checkpoint) product backlog.
+* Given below is a frozen depiction of our Project Part 4 (Final Checkpoint) product backlog.
 * [Here](https://github.com/orgs/CMPUT301W23T02/projects/2/views/1) is the link if you want to visit the product backlog as it is currently 
   updated. 
 * Story points are assigned using fibonacci values - 1, 2, 3, 5, 8 and 13 and are a representation how long it will take to finish a piece of work in relation to other pieces of work. In other words, story points measure the estimated effort needed to complete a given user story.
