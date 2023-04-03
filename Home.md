@@ -38,6 +38,6 @@ Welcome to the Codekamon wiki!
 * Part 4
   * [Product Backlog](https://github.com/CMPUT301W23T02/Codekamon/wiki/Part-4-Product-Backlog)
   * [Storyboard]()
-  * [Sprint Planning]()
+  * [Sprint Planning](https://github.com/CMPUT301W23T02/Codekamon/wiki/Part-4-Sprint-Planning-and-Reviews)
   * [UML]()
   * [JavaDocumentation]()
