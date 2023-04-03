@@ -30,7 +30,7 @@
 
 ## Stage 5 (Leaderboard Stage):
 
-![](https://github.com/CMPUT301W23T02/Codekamon/blob/main/state%20pngs/leaderboard.png)
+![](https://github.com/CMPUT301W23T02/Codekamon/blob/main/state%20pngs/Leaderboard stage.png)
 
 ## Stage 6 (Find Other Player Profile Stage):
 
